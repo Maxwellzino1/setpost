@@ -1,0 +1,4 @@
+const ids=["studio","reveal","menu"];function show(id){ids.forEach(x=>document.getElementById(x).classList.toggle("active",x===id))}
+const bar=document.getElementById("bar"),loading=document.getElementById("loading");let p=0;const timer=setInterval(()=>{p=Math.min(100,p+4);bar.style.width=p+"%";if(p===100){clearInterval(timer);loading.textContent="EXPERIENCE READY";setTimeout(()=>show("reveal"),450)}},65);
+document.getElementById("skip").onclick=()=>{clearInterval(timer);show("reveal")};document.getElementById("enter").onclick=()=>show("menu");document.getElementById("year").textContent=new Date().getFullYear();
+const notice=document.getElementById("notice");let noticeTimer;document.querySelectorAll(".card").forEach(card=>card.onclick=()=>{notice.textContent=card.dataset.mode+" is on our development roadmap. Gameplay development comes next.";notice.classList.add("show");clearTimeout(noticeTimer);noticeTimer=setTimeout(()=>notice.classList.remove("show"),2600)});
