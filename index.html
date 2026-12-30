@@ -1,25 +1,51 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07172e"><title>SET POST | Mazik Stoodio</title><link rel="stylesheet" href="style.css"></head>
-<body><main id="app">
-<section class="screen active" id="studio">
- <div class="glow"></div><div class="studio-content">
-  <div class="ms-mark"><span>M</span><b>S</b></div>
-  <p class="eyebrow">AN INDEPENDENT GAME STUDIO</p><h1>MAZIK <span>STOODIO</span></h1>
-  <p class="tagline">BUILDING GAMES BEYOND IMAGINATION.</p>
-  <div class="track"><i id="bar"></i></div><small id="loading">PREPARING YOUR EXPERIENCE</small>
- </div><button class="skip" id="skip">SKIP INTRO ↗</button>
-</section>
-<section class="screen" id="reveal">
- <div class="topline">MAZIK STOODIO <span>ORIGINAL FOOTBALL EXPERIENCE</span></div>
- <div class="reveal-content"><div class="sp-mark"><span>S</span><b>P</b></div><p class="eyebrow">MAZIK STOODIO PRESENTS</p><h2>SET<span>POST</span></h2><p class="tagline">THE BEAUTIFUL GAME. THE STREET CULTURE.</p><div class="ball">⚽</div><button class="primary" id="enter">ENTER GAME →</button></div>
- <small class="bottom">A FOOTBALL WORLD BUILT FROM THE GROUND UP</small>
-</section>
-<section class="screen menu" id="menu">
- <header><div class="brand"><div class="mini-ms">MS</div><div><b>MAZIK STOODIO</b><small>BUILDING GAMES BEYOND IMAGINATION.</small></div></div><small>EARLY PROTOTYPE • 0.1</small></header>
- <div class="hero"><p class="eyebrow">WELCOME TO YOUR FOOTBALL WORLD</p><h2>SET <span>POST</span></h2><p>Two sides of the beautiful game. One original football experience.</p></div>
- <div class="cards">
-  <button class="card pro" data-mode="Professional Football"><small>01 / THE GLOBAL GAME</small><span class="icon">🏟</span><strong>PROFESSIONAL<br>FOOTBALL</strong><em>Teams • Matches • Tournaments</em><b class="explore">EXPLORE ↗</b></button>
-  <button class="card street" data-mode="Naija Street Football"><small>02 / THE STREET GAME</small><span class="icon">⚽</span><strong>NAIJA STREET<br>FOOTBALL</strong><em>Monkey Post • One Touch • More</em><b class="explore">EXPLORE ↗</b></button>
- </div>
- <footer><span>MADE WITH PURPOSE IN NIGERIA 🇳🇬</span><span>MAZIK STOODIO © <span id="year"></span></span></footer>
-</section><div id="notice" role="status"></div></main><script src="script.js"></script></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#030817">
+  <meta name="description" content="SET POST — football beyond the ordinary.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <title>SET POST</title>
+</head>
+<body>
+  <main id="app" class="app">
+    <section id="intro-ms" class="screen intro active" aria-label="Mazik Stoodio logo intro">
+      <div class="energy energy-one"></div><div class="energy energy-two"></div>
+      <img class="ms-logo" src="assets/mazik-ms-logo.png" alt="MS logo">
+      <div class="light-sweep"></div>
+    </section>
+    <section id="intro-sp" class="screen intro" aria-label="SET POST logo intro">
+      <div class="stadium-glow"></div>
+      <img class="sp-logo" src="assets/set-post-shield-blue-white.png" alt="SET POST shield logo">
+      <div class="pitch-line"></div>
+    </section>
+    <section id="home" class="screen home" aria-label="SET POST main menu">
+      <header class="topbar">
+        <img src="assets/set-post-shield-blue-white.png" alt="" class="menu-mark">
+        <div class="topbar-name">SET POST</div>
+        <div class="topbar-studio">MAZIK STOODIO</div>
+      </header>
+      <div class="home-content">
+        <p class="eyebrow">CHOOSE YOUR GAME</p>
+        <h1>THE GAME<br><span>STARTS HERE.</span></h1>
+        <div class="mode-grid">
+          <button class="mode-card" data-mode="professional">
+            <span class="mode-number">01</span><span class="mode-title">PROFESSIONAL<br>FOOTBALL</span>
+            <span class="mode-note">The global game</span><span class="mode-arrow">↗</span>
+          </button>
+          <button class="mode-card street" data-mode="street">
+            <span class="mode-number">02</span><span class="mode-title">NAIJA STREET<br>FOOTBALL</span>
+            <span class="mode-note">Own your street</span><span class="mode-arrow">↗</span>
+          </button>
+        </div>
+        <p class="menu-foot">A NEW FOOTBALL WORLD IS IN DEVELOPMENT</p>
+      </div>
+    </section>
+    <div id="notice" class="notice" role="status"></div>
+    <button id="skip" class="skip" type="button">SKIP INTRO</button>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

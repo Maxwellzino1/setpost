@@ -1,0 +1,12 @@
+{
+  "name": "SET POST",
+  "short_name": "SET POST",
+  "description": "SET POST by MAZIK STOODIO",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#020611",
+  "theme_color": "#030817",
+  "icons": []
+}

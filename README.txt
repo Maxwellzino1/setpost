@@ -1,25 +1,23 @@
-MAZIK STOODIO — SET POST PROTOTYPE 0.1
+SET POST — PWA REDESIGN PROTOTYPE 0.2
 
-This is an original first-step HTML/CSS/JavaScript interface prototype.
+WHAT CHANGED
+- Opening sequence shows the supplied MAZIK STOODIO MS emblem alone.
+- Next screen shows the supplied SET POST shield, recoloured light blue and white.
+- Removed the slogan and “MAZIK STOODIO PRESENTS” from the intro.
+- Main menu is landscape-first and includes Professional Football and Naija Street Football.
+- Added a basic PWA manifest and offline service worker.
 
-HOW TO RUN ON ANDROID
-1. Extract this ZIP into a folder.
-2. Keep index.html, style.css and script.js together.
-3. Open index.html in Chrome, or open the folder in Acode and use its preview.
-4. Internet is not required for the prototype to run. The design uses system fonts.
+IMPORTANT
+This is an interface/intro prototype, NOT a playable 3D football game yet.
+The MS image is cropped from the supplied artwork. The SET POST emblem is cropped from
+the supplied screenshot and recoloured; please inspect it because the source was a phone
+screenshot rather than a transparent logo file.
+Landscape locking is requested where the browser supports it; browser behaviour can vary.
 
-WHAT WORKS
-- Mazik Stoodio intro with MS monogram and progress animation.
-- Skip intro button.
-- SET POST title reveal with SP monogram.
-- Enter Game button.
-- Main menu with Professional Football and Naija Street Football sections.
-- Responsive layout for phone screens.
+HOW TO TEST
+A PWA needs to be served from HTTPS (or localhost) to install and use its service worker.
+For a quick visual test, open index.html in a browser. For installation, upload the folder
+to an HTTPS host, then open it in Chrome on Android and choose Install app / Add to Home screen.
 
-WHAT IS NOT BUILT YET
-- The football modes are not playable yet.
-- There are no 3D players, stadiums, ball physics or AI yet.
-- This is the first interface milestone, not the finished game.
-
-COPYRIGHT APPROACH
-The monograms and interface are original first-draft designs made for this prototype. No third-party game logos, club branding, player likenesses, paid models, music or external images are included.
+NEXT
+Move the actual 3D game project into Godot. This prototype is only the first visual shell.
